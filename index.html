@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tax Invoice / Receipt</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="invoice-wrapper" style="position: relative">
+      <br />
+      <div><br /></div>
+      <div><br /></div>
+
+      <header class="invoice-header">
+        <br />
+        <div
+          class="header-left"
+          style="display: flex; flex: 1; align-items: flex-start"
+        >
+          <div class="logo-box">LOGO</div>
+          <div class="company-info">
+            <div class="company-name-th">บริษัท อุปกรณ์ จำกัด</div>
+            <div class="company-name-en">EQUIPMENT CO.,LTD.</div>
+            <div class="company-text">
+              <span class="company-text-line company-text-left"
+                >สำนักงานใหญ่ : 322 หมู่ที่ 5 อ.บางบัวทอง อ.บางบัวทอง จ.นนทบุรี
+                11110</span
+              >
+              <span class="company-text-line company-text-left inline"
+                >Head office : 322 Moo 5, Bang Bua Thong Subdistrict, Bang Bua
+                Thong District, Nonthaburi Province 11110</span
+              >
+              <span class="company-text-line company-text-left"
+                >โทร. 02-333-5555 fax. 02-333-5565 เลขประจำตัวผู้เสียภาษี
+                0124567899637</span
+              >
+            </div>
+          </div>
+          <div class="original-panel">
+            <div
+              class="original-panel"
+              style="max-width: 180px; word-break: break-word"
+            >
+              <div class="original-pill">
+                <span class="original-th">ต้นฉบับ</span>
+              </div>
+              <div class="original-en">ORIGINAL</div>
+              <div class="original-note">เอกสารออกเป็นชุด</div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <br />
+      <section class="doc-title">
+        <div class="title-pill">
+          <div class="title-th">ใบกำกับภาษี / ใบเสร็จรับเงิน</div>
+          <div class="title-en">TAX INVOICE / RECEIPT</div>
+        </div>
+      </section>
+
+      <section class="customer-section">
+        <div class="customer-row">
+          <span class="label">นามลูกค้า</span>
+          <span class="value grow highlight-blue-bold"
+            >&nbsp;บริษัท รับเหมาก่อสร้าง 2020 จำกัด</span
+          >
+          <span class="meta-label">เลขที่</span>
+          <span class="meta-value highlight-blue-bold">02-001</span>
+        </div>
+
+        <div class="customer-row">
+          <span class="value grow">
+            <span class="label" style="color: #000">ที่อยู่</span
+            ><span class="highlight-blue">
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+              <span class="highlight-blue-bold">311/11 หมู่ที่ 6 ต.โสนลอย</span>
+              <br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+              <span class="highlight-blue-bold"
+                >อ.บางบัวทอง จ.นนทบุรี 11110</span
+              ></span
+            >
+          </span>
+          <span class="meta-label">วันที่</span>
+          <span class="meta-value highlight-blue-bold">5/4/64</span>
+        </div>
+
+        <div class="customer-row tax-row">
+          <span class="label">เลขประจำตัวผู้เสียภาษี</span>
+          <span class="value tax-no highlight-blue-bold"
+            >&nbsp;&nbsp;&nbsp;&nbsp;0 7485 96321 45 6</span
+          >
+
+          <span class="checkbox-square3 checked"></span>
+          <span class="label small">สำนักงานใหญ่</span>
+          <span class="checkbox-square2"></span>
+          <span class="label small">สาขาที่</span>
+        </div>
+      </section>
+
+      <table class="items-table border-black-table">
+        <thead>
+          <tr>
+            <th class="col-no" style="color: #ffffff">ลำดับ</th>
+            <th class="col-code" style="color: #fff">รหัสสินค้า</th>
+            <th class="col-desc" style="color: #fff">รายละเอียด</th>
+            <th class="col-qty" style="color: #fff">จำนวน</th>
+            <th class="col-unit" style="color: #fff">หน่วย</th>
+            <th class="col-price" style="color: #fff">ราคา/หน่วย</th>
+            <th class="col-amount" style="color: #ffffff">จำนวนเงิน</th>
+          </tr>
+        </thead>
+        <tbody class="faint-borders">
+          <tr>
+            <td>1</td>
+            <td>P-001</td>
+            <td class="text-left">เสาเข็ม 18 X 21.00 ม.</td>
+            <td class="text-right">6.00</td>
+            <td>ตัน</td>
+            <td>12,000.00</td>
+            <td class="text-right">72,000.00</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td class="text-left">&nbsp;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <section class="remark-summary-section">
+        <div class="remark-box">
+          <div class="remark-header-box">
+            ตัวอีกษร.
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(เจ็ดหมื่นเจ็ดพันสี่สิบบาท)
+          </div>
+          <div>
+            <br /><br /><br />
+            <span class="cash-label"
+              ><span class="checkbox-square"></span> เงินสด</span
+            >
+            <span class="checkbox-square"></span> เงินโอนเข้าบัญชี<span
+              class="underline mid"
+            ></span
+            ><br />
+            <span class="checkbox-square"></span> เช็คเลข
+            <span class="underline short"></span> ธนาคาร
+            <span class="underline long"></span><br />
+            <div style="margin-left: 14px">
+              &nbsp; วันที่ <span class="underline mid"></span> จำนวนเงิน
+              <span class="underline long"></span>
+              <div class="pay-note">
+                หมายเหตุ :<br />
+                1. หมายเหตุบรรทัดที่ 1<br />
+                2. หมายเหตุบรรทัดที่ 2<br />
+                3. หมายเหตุบรรทัดที่ 3
+              </div>
+            </div>
+          </div>
+        </div>
+        <table class="summary-table">
+          <tr>
+            <td class="label">
+              รวมเงิน<br />
+              <span class="en">TOTAL AMOUNT</span>
+            </td>
+            <td class="value">72,000.00</td>
+          </tr>
+          <tr>
+            <td class="label">
+              หัก เงินมัดจำ<br />
+              <span class="en">DEPOSIT</span>
+            </td>
+            <td class="value">0.00</td>
+          </tr>
+          <tr>
+            <td class="label">
+              มูลค่าสินค้าหลังหักมัดจำ<br />
+              <span class="en">TOTAL AMOUNT AFTER DEPOSIT</span>
+            </td>
+            <td class="value">72,000.00</td>
+          </tr>
+          <tr>
+            <td class="label">
+              ภาษีมูลค่าเพิ่ม 7%<br />
+              <span class="en">VAT</span>
+            </td>
+            <td class="value">5,040.00</td>
+          </tr>
+          <tr>
+            <td class="label total">
+              ยอดเงินสุทธิ<br />
+              <span class="en">GRAND TOTAL</span>
+            </td>
+            <td class="value total text-right">77,040.00</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="sign-section">
+        <div class="sign-box3">
+          <div class="sign-header">
+            ได้รับสินค้าตามรายการข้างบนไว้เรียบร้อยแล้ว
+          </div>
+          &nbsp;
+          <div class="text-left">
+            ผู้รับสินค้า<span class="underline short"></span
+            ><span class="underline short"></span
+            ><span class="underline short"></span>
+          </div>
+          <div class="text-left">
+            วันที่<span class="underline long"></span
+            ><span class="underline long"></span>
+          </div>
+        </div>
+
+        <div class="sign-box1">
+          <div class="sign-header"></div>
+          &nbsp;
+          <div class="text-left">
+            ผู้ส่งสินค้า <span class="underline mid"></span
+            ><span class="underline mid"></span>
+          </div>
+          <div class="text-left">
+            วันที่<span class="underline long"></span
+            ><span class="underline short"></span>
+          </div>
+        </div>
+
+        <div class="sign-box2">
+          <div class="sign-header">ในนาม บริษัท อุปกรณ์ จำกัด</div>
+          <div class="sign-line sign-label">ผู้มีอำนาจลงนาม</div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
